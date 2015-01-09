@@ -1,6 +1,7 @@
 # 1.2.1
 
 Small bugfix release - Cardinality is not an optional part of the schema.
+Important - The project now depends on Clojure 1.5.0 due to usage of cond->
 
 # 1.2.0
 
