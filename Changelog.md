@@ -1,14 +1,14 @@
 # 1.2.1
 
-Small bugfix release - Cardinality is not an optional part of the schema.
-Important - The project now depends on Clojure 1.5.0 due to usage of cond->
+ - Small bugfix release - Cardinality is not an optional part of the schema.
+ - Important - The project now depends on Clojure 1.5.0 due to usage of cond->
 
 # 1.2.0
 
-Implemented eliding optional defaults for schema (thanks @stephenbrady) - https://github.com/Yuppiechef/datomic-schema/pull/3
+ - Implemented eliding optional defaults for schema (thanks @stephenbrady) - https://github.com/Yuppiechef/datomic-schema/pull/3
 
 # 1.1.0
 
-Please note that the defschema and defpart used by default prior to v1.1.0 are now deprecated. The functions will continue to live on, but it's recommended that you use the schema and part macro's directly instead.
+ - Please note that the defschema and defpart used by default prior to v1.1.0 are now deprecated. The functions will continue to live on, but it's recommended that you use the schema and part macro's directly instead.
 
-This is because these functions don't maintain a global state - you'll need to collect the schema yourself and pass that off to the generate-schema function. The global state is messy and doesn't allow libraries and multiple databases to work cleanly.
+ - This is because these functions don't maintain a global state - you'll need to collect the schema yourself and pass that off to the generate-schema function. The global state is messy and doesn't allow libraries and multiple databases to work cleanly.
