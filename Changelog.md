@@ -1,3 +1,7 @@
+# 1.2.1
+
+Small bugfix release - Cardinality is not an optional part of the schema.
+
 # 1.2.0
 
 Implemented eliding optional defaults for schema (thanks @stephenbrady) - https://github.com/Yuppiechef/datomic-schema/pull/3
