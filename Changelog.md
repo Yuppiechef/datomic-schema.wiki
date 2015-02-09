@@ -1,3 +1,6 @@
+# 1.2.2
+ - Small improvement to the generate-schema that will allow you to mix normal datomic schema in between the (schema) definitions.
+
 # 1.2.1
 
  - Small bugfix release - Cardinality is not an optional part of the schema.
