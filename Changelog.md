@@ -1,3 +1,12 @@
+# 1.3.0
+ - *API Break*: `schema-to-datomic` signature change - now takes an opts map with `:index-all?` and `:gen-all?` instead of just a boolean for `gen-all?`
+ - *API Break*: The stateful `defschema`, `defpart`, `build-schema` and `build-parts` macro's and functions have been removed.
+ - *API Break*: `field-to-datomic`, `schema-to-datomic` and `part-to-datomic` have all been changed to more idiomatic names `field->datomic`, `schema->datomic` and `part->datomic`
+ - Implemented `:index-all?` to `schema-to-datomic` which flags all attributes for indexing by default. 
+ - Included `dbfn` and `defdbfn` macro's along with `dbfns->datomic` function for easily defining db functions into the schema.
+ - Added datomic dev dependency and datomic-schema.schema is now requiring the `datomic.api` and `datomic.function` namespaces. 
+ - Implemented tests for checking that the schema generation works as expected
+
 # 1.2.2
  - Small improvement to the generate-schema that will allow you to mix normal datomic schema in between the (schema) definitions.
 
