@@ -3,7 +3,7 @@
  - *API Break*: The stateful `defschema`, `defpart`, `build-schema` and `build-parts` macro's and functions have been removed.
  - *API Break*: `field-to-datomic`, `schema-to-datomic` and `part-to-datomic` have all been changed to more idiomatic names `field->datomic`, `schema->datomic` and `part->datomic`
  - *API Break*: The `tempid-fn` argument has been removed from all functions and d/tempid directly used.
- - Implemented `:index-all?` to `schema-to-datomic` which flags all attributes for indexing by default. 
+ - Implemented `:index-all?` to `generate-schema` which flags all attributes for indexing by default. 
  - Included `dbfn` and `defdbfn` macro's along with `dbfns->datomic` function for easily defining db functions into the schema.
  - Added datomic dev dependency and datomic-schema.schema is now requiring the `datomic.api` and `datomic.function` namespaces. 
  - Implemented tests for checking that the schema generation works as expected
